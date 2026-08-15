@@ -1,0 +1,8 @@
+{
+    "primary_model_status": "UNAVAILABLE",
+    "serving_status": "DEGRADED",
+    "recommendation_source": "FALLBACK",
+    "fallback_reason": "Simulated primary recommendation model failure",
+    "fallback_recommendations_returned": 10,
+    "status": "PASS"
+}

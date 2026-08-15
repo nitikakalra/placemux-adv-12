@@ -1,0 +1,50 @@
+{
+    "task": "Task 12 Personalization & Recommendation Engine",
+    "timestamp": "2026-08-15T15:25:15.919097",
+    "model": {
+        "model_name": "placemux_personalization_hybrid",
+        "model_version": "v3.0.0",
+        "model_type": "two_sided_hybrid_content_recommendation",
+        "candidate_count": 2484,
+        "job_count": 1167,
+        "top_k": 10,
+        "latency_slo_ms": 150.0,
+        "created_at": "2026-08-15T15:24:41.923717"
+    },
+    "evaluation": {
+        "evaluation_candidates": 300,
+        "baseline": {
+            "precision_at_10": 0.9760000000000001,
+            "coverage": 0.48500428449014565,
+            "diversity": 0.19533333333333333
+        },
+        "personalized": {
+            "precision_at_10": 0.985,
+            "coverage": 0.4730077120822622,
+            "diversity": 0.216
+        },
+        "improvement": {
+            "precision_at_10": 0.008999999999999897,
+            "coverage": -0.011996572407883432,
+            "diversity": 0.020666666666666667
+        }
+    },
+    "latency": {
+        "requests": 100,
+        "mean_latency_ms": 9.332571000018106,
+        "p50_latency_ms": 7.770950000121957,
+        "p95_latency_ms": 14.815000000294276,
+        "max_latency_ms": 16.26140000007581,
+        "latency_slo_ms": 150.0,
+        "status": "PASS"
+    },
+    "failure_test": {
+        "primary_model_status": "UNAVAILABLE",
+        "serving_status": "DEGRADED",
+        "recommendation_source": "FALLBACK",
+        "fallback_reason": "Simulated primary recommendation model failure",
+        "fallback_recommendations_returned": 10,
+        "status": "PASS"
+    },
+    "random_state": 42
+}

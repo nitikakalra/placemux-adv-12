@@ -1,0 +1,10 @@
+{
+    "model_name": "placemux_personalization_hybrid",
+    "model_version": "v3.0.0",
+    "model_type": "two_sided_hybrid_content_recommendation",
+    "candidate_count": 2484,
+    "job_count": 1167,
+    "top_k": 10,
+    "latency_slo_ms": 150.0,
+    "created_at": "2026-08-15T15:24:41.923717"
+}

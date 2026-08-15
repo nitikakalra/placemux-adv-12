@@ -1,0 +1,20 @@
+{
+    "candidate_to_job_example": {
+        "rank": 1,
+        "candidate_id": "16852973",
+        "job_id": "3901167349",
+        "job_title": "Human Resources Business Partner",
+        "job_category": "HR",
+        "score": 0.2846657335758209,
+        "reason": "Matched because of shared profile signals: hr."
+    },
+    "company_to_candidate_example": {
+        "rank": 1,
+        "job_id": "3902668440",
+        "job_title": "Sr Human Resource Generalist",
+        "candidate_id": "17812897",
+        "candidate_category": "HR",
+        "score": 0.4864000678062439,
+        "reason": "Matched because of shared profile signals: employee, hr."
+    }
+}

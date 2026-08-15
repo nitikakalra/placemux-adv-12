@@ -1,0 +1,18 @@
+{
+    "evaluation_candidates": 300,
+    "baseline": {
+        "precision_at_10": 0.9760000000000001,
+        "coverage": 0.48500428449014565,
+        "diversity": 0.19533333333333333
+    },
+    "personalized": {
+        "precision_at_10": 0.985,
+        "coverage": 0.4730077120822622,
+        "diversity": 0.216
+    },
+    "improvement": {
+        "precision_at_10": 0.008999999999999897,
+        "coverage": -0.011996572407883432,
+        "diversity": 0.020666666666666667
+    }
+}

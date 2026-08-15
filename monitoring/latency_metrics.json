@@ -1,0 +1,9 @@
+{
+    "requests": 100,
+    "mean_latency_ms": 9.332571000018106,
+    "p50_latency_ms": 7.770950000121957,
+    "p95_latency_ms": 14.815000000294276,
+    "max_latency_ms": 16.26140000007581,
+    "latency_slo_ms": 150.0,
+    "status": "PASS"
+}
